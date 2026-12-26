@@ -2,7 +2,7 @@
 
 Can a learner choose among stochastic bandit algorithms when only one has a guaranteed expected regret bound?
 
-For stochastic bandit model selection with fresh restarts, we characterize minimax regret without assuming a tail bound for that algorithm or any regret guarantee for its competitors. The result covers base algorithms with different regret exponents and gives the cost of achieving a prescribed confidence level. We also quantify the tradeoff between expected regret and performance across all confidence levels for a single policy. The method stops a run when its observed reward deficit crosses a threshold. An application to noisy optimization of smooth functions gives sharp cumulative regret bounds for Matérn kernel balls.
+For stochastic bandit model selection with fresh restarts, we characterize minimax regret without assuming a tail bound for that algorithm or any regret guarantee for its competitors. For K base algorithms with one guaranteed expected regret bound A√n after n pulls, minimax expected regret over T rounds is Θ(min{T, A√(KT)}). For more general regret exponents, we also quantify the tradeoff between expected regret and performance across all confidence levels for a single policy. The method stops a run when its observed reward deficit crosses a threshold. An application to noisy optimization of smooth functions gives sharp cumulative regret bounds for Matérn kernel balls.
 
 Keywords: bandit model selection, stochastic bandits, restarts, confidence bounds
 
